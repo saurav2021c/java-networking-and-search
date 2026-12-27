@@ -1,0 +1,1 @@
+Network protocols connect clients and servers. A search client sends a query to a search server.

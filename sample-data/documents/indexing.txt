@@ -1,0 +1,1 @@
+A search engine builds an index to speed up document search.
